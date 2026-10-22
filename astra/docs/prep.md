@@ -12,6 +12,9 @@
 ### 2.1 메리츠증권 iMeritz 설치하기
 [iMERITZ - 메리츠증권](https://home.imeritz.com/odermdia/OderMdiaDnldHts.do)
 
+### 2.2 유진투자증권 챔프-플러스 설치하기
+[유진투자증권 홈페이지](https://www.eugenefn.com)에서 HTS 챔프-플러스를 설치합니다. ([설정 방법](eugene.md))
+
 !!! warning "주의"
     HTS 설정은 초기값으로 되어 있어야 Astra가 잘 동작합니다. 동작에 문제가 있는 경우 설정 초기화 또는 HTS 재설치로 해결이 될 수 있습니다.
 

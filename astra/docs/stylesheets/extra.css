@@ -1,0 +1,49 @@
+/* API 다운로드 카드 */
+.download-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1.2em 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  background: var(--md-code-bg-color);
+}
+
+.download-card__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.download-card__meta {
+  margin-top: 0.2rem;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset a.download-card__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 1rem;
+  border-radius: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--md-primary-bg-color);
+  background: var(--md-primary-fg-color);
+  transition: opacity 0.15s;
+}
+
+.md-typeset a.download-card__button:hover {
+  color: var(--md-primary-bg-color);
+  opacity: 0.85;
+}
+
+.download-card__button svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: currentColor;
+}

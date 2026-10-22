@@ -28,6 +28,8 @@ theme:
     - content.action.edit
     - content.action.view
     - navigation.footer
+extra_css:
+  - stylesheets/extra.css
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -47,6 +49,7 @@ nav:
   - ⚙️ HTS 설정:
     - 🇲 메리츠증권: meritz.md
     - 🇲 메리츠증권 국장: meritz_korea.md
+    - 🇪 유진투자증권: eugene.md
   - 📄 사용방법:
     - ⭐ 공통: usage.md
     - 📈 떨사오팔: tsop.md
@@ -59,6 +62,7 @@ nav:
     - 📈 실사오팔 백테스트: rtsop_backtest.md
   - ⬇️ 다운로드:
     - ⭐ ASTRA: download.md
+    - 🚀 API: download_api.md
     - 📈 실사오팔 백테스트: download_rtsop.md
   - 📌 자주 묻는 질문: faq.md
   - 💬 문의하기: question.md
