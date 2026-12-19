@@ -29,7 +29,7 @@ ASTRA API가 이 부분을 제공하니, 매매 아이디어를 코드로 옮기
 
 ```bash
 # 다운로드 경로에서 실행
-pip install astra_api-0.3.0-cp310-abi3-win_amd64.whl
+pip install astra_api-0.3.1-cp310-abi3-win_amd64.whl
 ```
 
 ## 📚 API 문서

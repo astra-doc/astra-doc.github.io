@@ -16,10 +16,10 @@
 ## 최신 버전 다운로드
 <div class="download-card">
   <div>
-    <div class="download-card__title">Astra API 0.3.0</div>
+    <div class="download-card__title">Astra API 0.3.1</div>
     <div class="download-card__meta">Windows 64비트 · Python 3.10 이상 · .whl</div>
   </div>
-  <a class="download-card__button" href="https://github.com/astra-doc/astra-api/releases/download/v0.3.0/astra_api-0.3.0-cp310-abi3-win_amd64.whl">
+  <a class="download-card__button" href="https://github.com/astra-doc/astra-api/releases/download/v0.3.1/astra_api-0.3.1-cp310-abi3-win_amd64.whl">
     <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
     다운로드
   </a>
@@ -29,7 +29,7 @@
 다운로드한 경로에서 명령 프롬프트를 열고 아래 명령어를 실행합니다. 이전 버전이 설치되어 있어도 그대로 업데이트됩니다.
 
 ```bash
-pip install astra_api-0.3.0-cp310-abi3-win_amd64.whl
+pip install astra_api-0.3.1-cp310-abi3-win_amd64.whl
 ```
 
 사용 방법은 [API 사용방법](api.md) 페이지를 참고하세요.
@@ -38,6 +38,9 @@ pip install astra_api-0.3.0-cp310-abi3-win_amd64.whl
     0.3.0 버전부터는 `connect()` 를 호출할 때 새 버전이 있으면 이 페이지 주소를 안내합니다.
 
 ## 변경 내역
+
+### 0.3.1 (2026-12-19)
+- 유진투자증권 해외주식 LOO 주문 지원 (매수/매도)
 
 ### 0.3.0 (2026-11-28)
 - 유진투자증권 지원 (`broker="유진투자증권"`, [HTS 설정 방법](eugene.md))
